@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+  margin:0;
+  text-align:center;
+  font-family: Arial;
+  background: linear-gradient(45deg,#ff758c,#ff7eb3,#ffb199);
+  color:white;
+}
+
+#login{
+  margin-top:120px;
+}
+
+input{
+  padding:12px;
+  border-radius:25px;
+  border:none;
+  font-size:16px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#ff4d6d;
+  font-size:16px;
+  cursor:pointer;
+}
+
+#loveMessage{
+  display:none;
+  padding:40px;
+  font-size:28px;
+  animation: fade 2s;
+}
+
+#gallery{
+  display:none;
+  padding:20px;
+}
+
+.photo{
+  margin:40px 0;
+}
+
+.photo img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.caption{
+  margin-top:15px;
+  font-size:18px;
+}
+
+@keyframes fade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="login">
+<h2>اكتب كلمة السر يا روحي 💋</h2>
+<input type="password" id="pass">
+<button onclick="check()">دخول</button>
+</div>
+
+<div id="loveMessage">
+💖 بحبك من 4 سنين...  
+وكل يوم بحبك أكتر من اليوم اللي قبله،  
+وجودك في حياتي نعمة بحمد ربنا عليها كل يوم،  
+ولو استنيتك العمر كله هكون مبسوطة،  
+لأنك اختياري الوحيد وقلبي اختارك من أول مرة ❤️  
+<br><br>
+<button onclick="showGallery()">شوف ذكرياتنا 💞</button>
+</div>
+
+<div id="gallery">
+
+<audio autoplay controls>
+<source src="PUT_SONG_LINK_HERE" type="audio/mpeg">
+</audio>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1TUNxHa0XCDqQmxZRynZBGAXe2P1TfSSj">
+<div class="caption">أول لحظة حسيت فيها إن قلبي اختارك ❤️</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1BxG5X7y8JFHZQGVj4-B6lmo4gFX9SeX5">
+<div class="caption">ضحكتك دي أمان عمري كله 😍</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=10on4j9MHYHt5qZvrkXQCPF1FFRj7U4oD">
+<div class="caption">أجمل ذكرى محفورة في قلبي 💕</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1AYGA3zKxjmY60rgOvlglkJ6Iuyq4_edI">
+<div class="caption">في حضنك الدنيا بتهدى ❤️</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=10HFDGvVvYGpyG1k3hzPhqYL-Wo9uF5Gi">
+<div class="caption">معاك بس بحس إني كاملة 💞</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1AFWtfjZLEvRMD1DguGTMRuNjZLeIU3jh">
+<div class="caption">أنت سعادتي اللي بدعي تفضل معايا دايمًا 💖</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1xlAUhbKy8SWdqpZovj0OaIrHAgBzVlZ6">
+<div class="caption">كل صورة معاك حكاية حب جديدة ✨</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1madASBmau2AqtQJPZD4K1zkWOFzPi8QW">
+<div class="caption">أجمل صدفة حصلتلي في حياتي 😭❤️</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1mEvPTMeSii4Cfc2nLkQr-m_4iuNLOOfg">
+<div class="caption">قلبي بيطمن أول ما بشوفك 💗</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1CXmMiTrrdxw6K1HjJ0L1lfiU11dJQatK">
+<div class="caption">أنت بيتي وأماني وكل دنيتي 💋</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1-cND6yiNGbS8ISsz_eIbmEwEM28--tFm">
+<div class="caption">معاك بس بحس إن الحياة حلوة 💓</div>
+</div>
+
+<div class="photo">
+<img src="https://drive.google.com/uc?export=view&id=1V7p6Yu-JYTsQN1QFpSCECymb0t0ZROLp">
+<div class="caption">وأفضل أحبك العمر كله… وعد ❤️</div>
+</div>
+
+</div>
+
+<script>
+function check(){
+  var password=document.getElementById("pass").value;
+  if(password==="952022"){
+    document.getElementById("login").style.display="none";
+    document.getElementById("loveMessage").style.display="block";
+  }else{
+    alert("غلط يا قلبي 😅");
+  }
+}
+
+function showGallery(){
+  document.getElementById("loveMessage").style.display="none";
+  document.getElementById("gallery").style.display="block";
+}
+</script>
+
+</body>
+</html>
